@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I'm a passionate data scientist with a strong foun
 - **Machine Learning:** Supervised & Unsupervised Learning, Model Development & Evaluation
 - **Natural Language Processing:** Text Analysis, Sentiment Analysis, Language Models
 - **Deep Learning:** Neural Networks, TensorFlow, PyTorch
-- **Data Visualization:** Matplotlib, Seaborn, Plotly, Tableau
+- **Data Visualization:** Matplotlib, Seaborn, Plotly
 - **Data Analysis:** Pandas, NumPy, Statistical Analysis
 
 ## 📍 Location
